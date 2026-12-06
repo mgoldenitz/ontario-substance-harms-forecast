@@ -16,7 +16,7 @@ The voice text is in `lines.json` ("say" is spoken, "text" is the subtitle and t
 
 1. Rundown. n01 "Three stories on opioid deaths in Ontario. The drop. The drug supply. The forecast."
 2. Story 1, THE DROP (dated Q3 2024 to 2025). n02 "Story one. In the third quarter of 2024, Ontario recorded 581 opioid deaths." n03 "Two quarters later, it was 330. A fall of 43 percent." n04 "From 2024 to 2025, Ontario's death rate fell 38 percent. Canada's fell 15." Stamp: "-43%".
-3. Band wipe. Story 2, THE SUPPLY (dated Aug 2024 to Mar 2025). n05 "Story two. A news search put four dated events on one timeline." n06 August 2024 hubs. n07 October 2024 tranquilizers in half of the samples. n08 fentanyl median below 1 percent. n09 January approval, March 31 closure. One beat of silence. n10 "The timing lines up. But these are Toronto samples only, and the data do not show what caused the drop." Stamp: "CAUSE NOT SHOWN".
+3. Band wipe. Story 2, THE SUPPLY (dated Aug 2024 to Mar 2025). n05 "Story two. A news search put four dated events on one timeline." n06 August 2024 hubs. n07 October 2024 tranquilizers in half of the samples. n08 fentanyl median below 1 percent. n09 January approval, March 31 closure. One beat of silence. n10 "The timing lines up. But these are Toronto samples only, and the data does not show what caused the drop." Stamp: "CAUSE NOT SHOWN".
 4. Band wipe. Story 3, THE FORECAST (dated Q1 2026). n11 deaths risen again to 389. n12 forecast 389 a quarter, 95 percent range 87 to 691 by mid-2027.
 5. Recap: the rundown again, rows ticked. n13 "Deaths fell. The supply changed. Why is still an open question." Slanted wipe into the end card with the source list.
 

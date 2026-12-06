@@ -34,6 +34,6 @@ export const FC = [
 export const EVENTS = [
   { m: 0.63, date: '20 AUG 2024', head: 'HUBS ANNOUNCED', sub: 'SITES BANNED NEAR SCHOOLS' },
   { m: 2.5, date: 'OCT 2024', head: 'TRANQUILIZER IN HALF', sub: 'OF EXPECTED FENTANYL SAMPLES' },
-  { m: 5.03, date: '2 JAN 2025', head: '9 SITES TO CONVERT', sub: 'APPROVED BY ONTARIO' },
+  { m: 5.03, date: '2 JAN 2025', head: '9 SITES TO BECOME HUBS', sub: 'APPROVED BY ONTARIO' },
   { m: 7.97, date: '31 MAR 2025', head: '9 SITES CLOSE', sub: 'PER CBC NEWS' },
 ];

@@ -51,7 +51,7 @@ const EV = [
   ...[97, 98, 99].map(t => ({ t, type: 'tick' })),
   { t: 99.8, type: 'why' }, { t: 102.5, type: 'end' },
 ];
-const VO_AT = { n01: 1.75, n02: 9.0, n03: 17.0, n04: 23.0, n05: 32.0, n06: 37.25, n07: 44.5, n08: 52.85, n09: 61.25, n10: 69.75, n11: 77.0, n12: 85.75, n13: 96.75 };
+const VO_AT = { n01: 1.75, n02: 9.0, n03: 17.0, n04: 23.0, n05: 32.0, n06: 37.25, n07: 44.5, n08: 52.85, n09: 61.25, n10: 70.45, n11: 77.35, n12: 86.05, n13: 96.75 };
 for (const id in VO_AT) EV.push({ t: VO_AT[id], type: 'vo', id });
 
 window.DUR = DUR; window.EV = EV; window.render = render; window.TEXTS = t => { render(t); return TX; };
