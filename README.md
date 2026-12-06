@@ -69,6 +69,16 @@ Ontario policy dates, Toronto drug-checking values and Ontario opioid deaths fro
 
 CATIE's possible causes of the drop, grouped by what this project's data can show. "Supported" means the Toronto data show the change in the same quarter as the drop. It does not show cause.
 
+## Films
+
+[![Film A poster](films/poster-news-90s.jpg)](films/news-90s.mp4)
+
+[Film A: Three stories on Ontario's opioid deaths](films/news-90s.mp4) (1 min 49 s, news style). Subtitles: [news-90s.srt](films/news-90s.srt).
+
+[![Film B poster](films/poster-chart-150s.jpg)](films/chart-150s.mp4)
+
+[Film B: The next dot is still empty](films/chart-150s.mp4) (2 min 49 s, one chart). Subtitles: [chart-150s.srt](films/chart-150s.srt).
+
 ## Files
 
 `scripts/01_load_and_profile.py` reads the raw CSV, lists every Ontario and Canada series with its first and last period and its count of missing values (`data/processed/series_inventory.csv`), and writes the quarterly counts in long form (`data/processed/quarterly_on_ca.csv`).
