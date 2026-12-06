@@ -1,0 +1,79 @@
+1
+00:00:00,500 --> 00:00:05,750
+Every model I built made the same mistake about Ontario's opioid deaths.
+
+2
+00:00:05,800 --> 00:00:12,433
+Each dot is three months of deaths in Ontario, counted by the Public Health Agency of Canada.
+
+3
+00:00:14,540 --> 00:00:21,940
+The line climbs past 700 deaths a quarter in 2021, then holds near 600 to 700.
+
+4
+00:00:22,540 --> 00:00:30,440
+I trained three forecasting models on every quarter up to September 2024, and asked them what comes next.
+
+5
+00:00:30,740 --> 00:00:35,640
+They all said more of the same: close to 600 deaths a quarter.
+
+6
+00:00:37,640 --> 00:00:43,540
+Then the real numbers came in. 436. Then 330.
+
+7
+00:00:43,940 --> 00:00:51,460
+Every model forecast too high. The best one missed by 207 deaths a quarter, on average.
+
+8
+00:00:52,260 --> 00:01:01,960
+So what changed? I searched Canadian news from June 2024 to June 2025, and pinned every dated event to the chart.
+
+9
+00:01:02,160 --> 00:01:09,860
+On August 20, Ontario announced new treatment hubs, and a ban on supervised consumption sites near schools.
+
+10
+00:01:09,960 --> 00:01:17,800
+Nine sites were set to close at the end of March 2025. By then, deaths had already fallen to 330.
+
+11
+00:01:18,600 --> 00:01:25,650
+The news gave no date for a change in the drug supply, so I read the numbers from Toronto's Drug Checking Service.
+
+12
+00:01:25,700 --> 00:01:34,760
+In October 2024, for the first time, more than half of the samples sold as fentanyl also contained a veterinary tranquilizer.
+
+13
+00:01:34,960 --> 00:01:45,020
+And the fentanyl got weaker. Where it was found, the median amount fell from 5% of a sample in August to 0.7% in November.
+
+14
+00:01:45,320 --> 00:01:50,887
+That change came at the same time as the drop, and before the sites closed.
+
+15
+00:01:51,420 --> 00:01:59,080
+But these are Toronto samples, from people who chose to test them. They show timing. They do not prove a cause.
+
+16
+00:02:00,280 --> 00:02:14,140
+The drop was also larger in Ontario than in Canada. Ontario's death rate fell from 14 to 8.7 per 100,000 people. Canada's fell from 16.2 to 13.7.
+
+17
+00:02:15,540 --> 00:02:22,760
+So what comes next? Refit on every quarter, the model says 389 deaths a quarter.
+
+18
+00:02:22,960 --> 00:02:33,480
+But the honest answer is a range. By the middle of 2027, anywhere from 87 to 691, in a 95 percent range.
+
+19
+00:02:34,080 --> 00:02:39,480
+A forecast can only extend the past. It did not see this drop coming.
+
+20
+00:02:40,480 --> 00:02:43,513
+The next dot is still empty.
