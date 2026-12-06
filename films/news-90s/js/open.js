@@ -88,7 +88,6 @@ const SOURCES = [
   'Events: news.ontario.ca, CBC News',
   'Drug checking: Toronto Drug Checking Service',
   'Forecast: ARIMA(0,1,0), this project',
-  'Narration: cloned voice (ElevenLabs)',
 ];
 
 export function endCard(t, t0) {
@@ -101,8 +100,12 @@ export function endCard(t, t0) {
   SOURCES.forEach((s, i) => {
     const a = seg(t, t0 + .5 + i * .12, t0 + .9 + i * .12); if (a <= 0) return;
     ctx.save(); ctx.globalAlpha *= a;
-    text(s, W / 2, 520 + i * 64, F.mono(30), i === 4 ? C.grey2 : C.grey, 'center', 0, 'src' + i);
+    text(s, W / 2, 520 + i * 64, F.mono(30), C.grey, 'center', 0, 'src' + i);
     ctx.restore();
   });
+  const g = seg(t, t0 + 1.2, t0 + 1.7); if (g <= 0) return;
+  ctx.save(); ctx.globalAlpha *= g;
+  text('github.com/mgoldenitz/ontario-substance-harms-forecast', W / 2, 880, F.mono(32), C.amber, 'center', 0, 'github');
+  ctx.restore();
 }
 

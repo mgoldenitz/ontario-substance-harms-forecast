@@ -63,4 +63,6 @@ export function drawForecast(g, t, w, cam) {
   }
   labS(g, 'The next dot is still empty', 480, 170, { kind: 'type', font: 'Newsreader', weight: 'italic 400', size: 44, color: P.ink,
     align: 'center', progress: seg(t, A.title, A.title + 1.2), alpha: 1 - seg(t, DUR - 0.6, DUR) });
+  labS(g, 'github.com/mgoldenitz/ontario-substance-harms-forecast', 480, 215, { kind: 'type', size: 18, color: P.graphite,
+    align: 'center', alpha: seg(t, A.title + 1.5, A.title + 2) * (1 - seg(t, DUR - 0.6, DUR)) });
 }

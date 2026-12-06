@@ -68,7 +68,7 @@ export function s2a(t) {
   axis(t, 32.2);
   for (let i = 0; i < 4; i++) card(t, i, 0);
   ctx.restore();
-  title(t, 36.4, '4 DATED EVENTS FROM A NEWS SEARCH', 200);
+  title(t, 36.4, '4 DATED EVENTS ON ONE TIMELINE', 200);
   frameS2(t, 'SOURCES: ONTARIO NEWSROOM, CBC NEWS', 'src2');
 }
 
@@ -181,7 +181,7 @@ export function s2d(t) {
   for (let i = 0; i < 4; i++) card(t, i, dim);
   deathsStrip(t, 69.9);
   ctx.restore();
-  title(t, 60.75, '4 DATED EVENTS FROM A NEWS SEARCH', 200);
+  title(t, 60.75, '4 DATED EVENTS ON ONE TIMELINE', 200);
   cornerTag(t, 71.8, 'TORONTO SAMPLES ONLY', 'tag2d');
   if (dim > 0) { ctx.fillStyle = `rgba(14,20,28,${.85 * dim})`; ctx.fillRect(560, 390, 800, 160); }
   stamp(t, 74.4, 'CAUSE NOT SHOWN', 960, 470, C.amber, 90, 'stamp-cause');
