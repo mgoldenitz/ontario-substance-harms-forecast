@@ -66,7 +66,7 @@ function row(t, i, arrive, tick) {
 export function rundown(t) {
   studioBg(t);
   dateBlock(t, 1.6);
-  [4.95, 5.95, 7.25].forEach((a, i) => row(t, i, a, null));
+  [4.5, 5.45, 6.4].forEach((a, i) => row(t, i, a, null));
 }
 
 export function recap(t) {

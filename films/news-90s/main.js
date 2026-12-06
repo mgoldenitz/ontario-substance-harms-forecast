@@ -6,7 +6,7 @@ import { s1a, s1c } from './js/story1.js';
 import { s2a, s2b, s2c, s2d } from './js/story2.js';
 import { s3 } from './js/story3.js';
 
-const DUR = 108.25;
+const DUR = 109.0;   // the GitHub line needs 5.1 s on screen to read
 // [end time, draw function]. Each scene runs until its end time.
 const SCENES = [
   [1.5, sting], [8.625, rundown], [22.75, s1a], [31.625, s1c],
@@ -33,18 +33,18 @@ function render(t) {
   }
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
   if (t < 102.625) bug(t, seg(t, 1.3, 1.6));
-  const f = seg(t, 107.5, DUR);
+  const f = seg(t, 108.25, DUR);
   if (f > 0) { ctx.fillStyle = `rgba(0,0,0,${f})`; ctx.fillRect(0, 0, W, H); }
 }
 
 // Sound events for mix.py (events.mjs writes them to events.json).
 const EV = [
   { t: 0, type: 'sting' },
-  ...[4.95, 5.95, 7.25].map(t => ({ t, type: 'row' })),
+  ...[4.5, 5.45, 6.4].map(t => ({ t, type: 'row' })),
   ...WIPES.map(t => ({ t, type: 'wipe' })),
   ...[22.75, 44.25, 52.75, 60.75].map(t => ({ t, type: 'cut' })),
   { t: 13.4, type: 'flap' }, { t: 18.3, type: 'flap' },
-  { t: 20.9, type: 'stamp' }, { t: 74.4, type: 'stamp' },
+  { t: 20.9, type: 'stamp' }, { t: 74.3, type: 'stamp' },
   { t: 26.9, type: 'pct' }, { t: 29.8, type: 'pct' },
   ...[37.4, 61.1, 67.0].map(t => ({ t, type: 'pin' })),
   { t: 50.0, type: 'burst' },

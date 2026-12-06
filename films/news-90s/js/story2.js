@@ -184,6 +184,6 @@ export function s2d(t) {
   title(t, 60.75, '4 DATED EVENTS ON ONE TIMELINE', 200);
   cornerTag(t, 71.8, 'TORONTO SAMPLES ONLY', 'tag2d');
   if (dim > 0) { ctx.fillStyle = `rgba(14,20,28,${.85 * dim})`; ctx.fillRect(560, 390, 800, 160); }
-  stamp(t, 74.4, 'CAUSE NOT SHOWN', 960, 470, C.amber, 90, 'stamp-cause');
+  stamp(t, 74.3, 'CAUSE NOT SHOWN', 960, 470, C.amber, 90, 'stamp-cause');
   frameS2(t, 'SOURCES: NEWS SEARCH, TDCS, PHAC', 'src2d');
 }
