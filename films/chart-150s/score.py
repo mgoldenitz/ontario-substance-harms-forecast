@@ -71,6 +71,13 @@ for e in EV:
     elif ty == 'cell':                                     # the empty next dot: one high note, no answer
         put(bell(PENTA[-1] + 12, 3.0), t, 0.08, 0.3)
 
+# A soft bed from the last fentanyl note to the held forecast, so the gaps around L14 to L17 are not silent.
+# Chords C and Am take turns, 8 s each, and overlap by 1.5 s so the fades join.
+b0 = max(e['t'] for e in EV if e['type'] == 'fent') + 0.5
+b1 = next(e['t'] for e in EV if e['type'] == 'held') + 1.5
+for j, at in enumerate(np.arange(b0, b1 - 1.5, 6.5)):
+    put(pad([48, 55, 64] if j % 2 == 0 else [45, 57, 64], min(8.0, b1 - at)), at, 0.05)
+
 # The hush and the caveat are quiet places: the score drops to 20% there.
 gain = np.ones(N, np.float32)
 for e in EV:
