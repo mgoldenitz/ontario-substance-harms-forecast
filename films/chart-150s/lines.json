@@ -1,0 +1,22 @@
+[
+  {"id": "L01", "gap": 0.5, "text": "Every model I built made the same mistake about Ontario's opioid deaths."},
+  {"id": "L02", "gap": 0.8, "text": "Each dot is three months of deaths in Ontario, counted by the Public Health Agency of Canada."},
+  {"id": "L03", "gap": 3.2, "text": "The line climbs past 700 deaths a quarter in 2021, then holds near 600 to 700."},
+  {"id": "L04", "gap": 1.2, "text": "I trained three forecasting models on every quarter up to September 2024, and asked them what comes next."},
+  {"id": "L05", "gap": 0.9, "text": "They all said more of the same: close to 600 deaths a quarter."},
+  {"id": "L06", "gap": 2.6, "text": "Then the real numbers came in. 436. Then 330."},
+  {"id": "L07", "gap": 1.0, "text": "Every model forecast too high. The best one missed by 207 deaths a quarter, on average."},
+  {"id": "L08", "gap": 1.4, "text": "So what changed? I searched Canadian news from June 2024 to June 2025, and pinned every dated event to the chart."},
+  {"id": "L09", "gap": 0.8, "text": "On August 20, Ontario announced new treatment hubs, and a ban on supervised consumption sites near schools."},
+  {"id": "L10", "gap": 0.7, "text": "Nine sites were set to close at the end of March 2025. By then, deaths had already fallen to 330."},
+  {"id": "L11", "gap": 1.4, "text": "The news gave no date for a change in the drug supply, so I read the numbers from Toronto's Drug Checking Service."},
+  {"id": "L12", "gap": 0.8, "text": "In October 2024, for the first time, more than half of the samples sold as fentanyl also contained a veterinary tranquilizer."},
+  {"id": "L13", "gap": 0.8, "text": "And the fentanyl got weaker. Where it was found, the median amount fell from 5% of a sample in August to 0.7% in November."},
+  {"id": "L14", "gap": 0.9, "text": "That change came at the same time as the drop, and before the sites closed."},
+  {"id": "L15", "gap": 1.6, "text": "But these are Toronto samples, from people who chose to test them. They show timing. They do not prove a cause."},
+  {"id": "L16", "gap": 1.8, "text": "The drop was also larger in Ontario than in Canada. Ontario's death rate fell from 14 to 8.7 per 100,000 people. Canada's fell from 16.2 to 13.7."},
+  {"id": "L17", "gap": 2.0, "text": "So what comes next? Refit on every quarter, the model says 389 deaths a quarter."},
+  {"id": "L18", "gap": 0.8, "text": "But the honest answer is a range. By the middle of 2027, anywhere from 87 to 691."},
+  {"id": "L19", "gap": 1.2, "text": "A forecast can only extend the past. It did not see this drop coming."},
+  {"id": "L20", "gap": 1.6, "text": "The next dot is still empty."}
+]
