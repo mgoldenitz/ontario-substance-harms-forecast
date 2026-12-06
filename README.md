@@ -75,11 +75,11 @@ CATIE's possible causes of the drop, grouped by what this project's data can sho
 
 [![Film A poster](films/poster-news-90s.jpg)](films/news-90s.mp4)
 
-[Film A: Three stories on Ontario's opioid deaths](films/news-90s.mp4) (1 min 49 s, news style). Subtitles: [news-90s.srt](films/news-90s.srt).
+[Film A: Three stories on Ontario's opioid deaths](films/news-90s.mp4) (1 min 49 s, news style).
 
 [![Film B poster](films/poster-chart-150s.jpg)](films/chart-150s.mp4)
 
-[Film B: The next dot is still empty](films/chart-150s.mp4) (2 min 49 s, one chart). Subtitles: [chart-150s.srt](films/chart-150s.srt).
+[Film B: The next dot is still empty](films/chart-150s.mp4) (2 min 49 s, one chart).
 
 ## Files
 
