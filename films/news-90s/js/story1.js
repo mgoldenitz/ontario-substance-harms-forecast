@@ -56,7 +56,7 @@ function pair(t, x, label, vals, color, tIn, tFall, pctLabel, tPct, id) {
   const base = 760, py = 24;
   const a = eo(seg(t, tIn, tIn + .5)); if (a <= 0) return;
   ctx.save(); ctx.globalAlpha *= a;
-  text(label, x + 170, base + 70, F.b8(48), color === C.amber ? C.paper : C.grey, 'center', 6, id);
+  text(label, x + 170, base + 92, F.b8(48), color === C.amber ? C.paper : C.grey, 'center', 6, id);
   const h0 = vals[0] * py * a;
   ctx.fillStyle = color === C.amber ? '#7A5A2A' : '#3E4855'; ctx.fillRect(x, base - h0, 150, h0);
   text('2024', x + 75, base + 32 + 0, F.mono(22), C.grey2, 'center');
