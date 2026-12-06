@@ -1,0 +1,13 @@
+series,model,forecasts,MAE,MAPE,pi95_coverage,cuts
+opioid_deaths,ARIMA (AIC),84,84.7,12.6,94.0,14
+opioid_deaths,Holt (damped),84,123.6,18.6,,14
+opioid_deaths,Seasonal naive,84,124.6,18.3,,14
+opioid_hospitalizations,ARIMA (AIC),84,60.6,11.0,92.9,14
+opioid_hospitalizations,Holt (damped),84,57.5,10.4,,14
+opioid_hospitalizations,Seasonal naive,84,76.1,13.8,,14
+stimulant_deaths,ARIMA (AIC),84,69.1,13.1,97.6,14
+stimulant_deaths,Holt (damped),84,93.2,18.1,,14
+stimulant_deaths,Seasonal naive,84,104.8,19.9,,14
+stimulant_hospitalizations,ARIMA (AIC),84,34.8,14.9,92.9,14
+stimulant_hospitalizations,Holt (damped),84,30.7,13.7,,14
+stimulant_hospitalizations,Seasonal naive,84,34.8,15.0,,14
