@@ -22,7 +22,7 @@ export function buildTimeline(lines, asr) {
     L[ln.id] = { start, end, text: ln.text, words, said };
     t = end;
   }
-  DUR = t + 3.5;
+  DUR = t + 6.0;   // 6 s tail: the GitHub line needs 5.1 s on screen to read
   anchors();
 }
 
