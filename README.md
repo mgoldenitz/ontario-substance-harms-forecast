@@ -117,9 +117,7 @@ Recent quarters are preliminary and Health Infobase revises earlier quarters wit
 
 ## Future work
 
-- Add the Canadian Substance Use Survey as context. The plan is in `docs/SCOPE.md`. No survey data are in this repository.
-- Read the Health Infobase data notes on which recent quarters are preliminary, as `docs/SCOPE.md` plans.
-- Test the model scripts. The unit tests in `tests/` cover the parsing and forecast helpers only.
+The Canadian Substance Use Survey is planned as context, as `docs/SCOPE.md` describes. No survey data are in this repository. The Health Infobase data notes on preliminary quarters are not yet read. The unit tests in `tests/` cover the parsing and forecast helpers only. The model scripts run but have no tests.
 
 ## Tools
 
