@@ -95,7 +95,7 @@ CATIE's possible causes of the drop, grouped by what this project's data can sho
 
 ## Power BI Report
 
-`powerbi/ontario_forecast.pbix` has three pages, also exported as `powerbi/ontario_forecast.pdf`. The first shows each Ontario series with the Python ARIMA forecast and its 95% interval. The second compares Ontario and Canada annual rates. The third uses Power BI's built-in forecast on opioid deaths: with the last six quarters hidden it predicted about 600 deaths a quarter for Q4 2024 to Q1 2026, the same over-forecast as the other tools.
+`powerbi/ontario_forecast.pbix` has three pages, also exported as `powerbi/ontario_forecast.pdf`. The forecast page shows each Ontario series with the Python ARIMA forecast and its 95% interval (image under [Forecast to Q2 2027](#forecast-to-q2-2027)). The Ontario vs Canada page compares annual rates (image under [Ontario fell faster than Canada](#ontario-fell-faster-than-canada)). The forecast check page, below, uses Power BI's built-in forecast on opioid deaths: with the last six quarters hidden it predicted about 600 deaths a quarter for Q4 2024 to Q1 2026, the same over-forecast as the other tools.
 
 ![Power BI forecast check page](images/powerbi_forecast_check.png)
 
