@@ -104,7 +104,7 @@ Film A is at the top of this page.
 The raw file is in the repository: `data/raw/SubstanceHarmsData.csv`, downloaded 25 October 2026. The download URL is in the header of `scripts/01_load_and_profile.py`.
 
 - Create a virtual environment and install the pinned packages:
-  `python -m venv .venv`, then `.venv\Scriptsctivate`, then `pip install -r requirements.txt`.
+  `python -m venv .venv`, then `.venv\Scripts\activate`, then `pip install -r requirements.txt`.
 - Run all analysis scripts in order from the repository root: `bash run_all.sh` (Git Bash on Windows). Script 05 needs R and the `forecast` package. `run_all.sh` skips it when `Rscript` is not found.
 - Open `dashboard/ontario_forecast.pbix` in Power BI Desktop. The report reads `powerbi/powerbi_quarterly.csv` by its absolute path. If the folder moves, point the data source to the new path. Report steps are in `dashboard/POWERBI_STEPS.md`.
 - Run the checks: `pip install pytest==9.2.0 ruff==0.17.6`, then `ruff check` and `pytest tests -q`.
