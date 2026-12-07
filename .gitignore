@@ -21,3 +21,24 @@ images/thumbnails/
 style-samples.md
 writing-style.md
 films/*.srt
+
+# Tests, lint and tool caches
+.pytest_cache/
+.ruff_cache/
+
+# Editor and agent settings
+.vscode/
+.codex/
+graphify-out/
+
+# Databases and large downloads (tracked files are not affected by these rules)
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.parquet
+
+# Generated film media: video, audio, stills, logs and fonts (tracked film files stay in git)
+films/*/out/
+films/*/stills/
+films/*/fonts/
