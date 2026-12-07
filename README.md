@@ -39,25 +39,25 @@ How each series moves through 02_holdout_and_forecast.py.
 
 In short:
 
-- Every model missed the drop that began in late 2024. The best one over-forecast Ontario opioid deaths by 207 a quarter (57%).
-- The models were not weak. In 14 tests on earlier, normal quarters, the same model was off by only 85 a quarter (13%).
-- The forecast to Q2 2027 is about 389 opioid deaths a quarter, with a 95% range that widens to 87 to 691.
+- Every model missed the drop that began in late 2024. The best one over-forecast Ontario opioid deaths by 207 per quarter (57%).
+- The models were not weak. In 14 tests on earlier, normal quarters, the same model was off by only 85 per quarter (13%).
+- The forecast to Q2 2027 is about 389 opioid deaths per quarter, with a 95% range that widens to 87 to 691.
 - Ontario's opioid death rate fell 38% in 2025, against 15% for Canada.
 - The drop began before any supervised consumption site closed. In Toronto, fentanyl became weaker and veterinary tranquilizers became more common in the same quarter.
 
 ### Holdout test: every model missed the drop
 
-The models were trained on data up to Q3 2024 and asked to forecast the next six quarters. All of them forecast too high, because nothing in the earlier data pointed to a drop. For opioid deaths the best model, ARIMA(0,1,0), was off by 207 deaths a quarter (MAPE 57%), and only 3 of the 6 actual values fell inside its 95% interval. The seasonal naive baseline was off by 242 (66%). Stimulant deaths had a similar error (about 189, 50%). Hospitalizations were easier to forecast (MAPE 25% for opioids, 17% for stimulants). Details: `results/holdout_metrics.csv`.
+The models were trained on data up to Q3 2024 and asked to forecast the next six quarters. All of them forecast too high, because nothing in the earlier data pointed to a drop. For opioid deaths the best model, ARIMA(0,1,0), was off by 207 deaths per quarter (MAPE 57%), and only 3 of the 6 actual values fell inside its 95% interval. The seasonal naive baseline was off by 242 (66%). Stimulant deaths had a similar error (about 189, 50%). Hospitalizations were easier to forecast (MAPE 25% for opioids, 17% for stimulants). Details: `results/holdout_metrics.csv`.
 
 ![Holdout test for Ontario opioid deaths](images/holdout_opioid_deaths.png)
 
 ### Rolling-origin test: the models work in normal quarters
 
-To check whether the models were simply weak, the test was repeated at 14 start points from Q4 2019 to Q1 2023, all before the drop. Here ARIMA was off by 85 opioid deaths a quarter (MAPE 13%) and by 69 stimulant deaths (13%). Its 95% interval held the real value 93% to 98% of the time, so the intervals are about the right width. The large holdout error comes from the drop, not from the models. Details: `results/rolling_origin_summary.csv` and `results/rolling_origin_by_horizon.csv`.
+To check whether the models were simply weak, the test was repeated at 14 start points from Q4 2019 to Q1 2023, all before the drop. Here ARIMA was off by 85 opioid deaths per quarter (MAPE 13%) and by 69 stimulant deaths (13%). Its 95% interval held the real value 93% to 98% of the time, so the intervals are about the right width. The large holdout error comes from the drop, not from the models. Details: `results/rolling_origin_summary.csv` and `results/rolling_origin_by_horizon.csv`.
 
 ### Forecast to Q2 2027
 
-Refit on all quarters, ARIMA forecasts about 389 opioid deaths a quarter from Q2 2026 to Q2 2027. This model is a random walk: it carries the last value (389 in Q1 2026) forward, and only the uncertainty grows. The 95% interval is 254 to 524 in Q2 2026 and 87 to 691 by Q2 2027. A level-shift term for the Q4 2024 drop makes the interval narrower but does not move the opioid death forecast. If Health Infobase revises the Q1 2026 count, the forecast moves by the same amount. All forecasts are in `results/forecasts.csv` and the charts in `images/`.
+Refit on all quarters, ARIMA forecasts about 389 opioid deaths per quarter from Q2 2026 to Q2 2027. This model is a random walk: it carries the last value (389 in Q1 2026) forward, and only the uncertainty grows. The 95% interval is 254 to 524 in Q2 2026 and 87 to 691 by Q2 2027. A level-shift term for the Q4 2024 drop makes the interval narrower but does not move the opioid death forecast. If Health Infobase revises the Q1 2026 count, the forecast moves by the same amount. All forecasts are in `results/forecasts.csv` and the charts in `images/`.
 
 ![Ontario forecast page](images/powerbi_ontario_forecast.png)
 
@@ -95,7 +95,7 @@ CATIE's possible causes of the drop, grouped by what this project's data can sho
 
 ## Power BI Report
 
-`powerbi/ontario_forecast.pbix` has three pages, also exported as `powerbi/ontario_forecast.pdf`. The forecast page shows each Ontario series with the Python ARIMA forecast and its 95% interval (image under [Forecast to Q2 2027](#forecast-to-q2-2027)). The Ontario vs Canada page compares annual rates (image under [Ontario fell faster than Canada](#ontario-fell-faster-than-canada)). The forecast check page, below, uses Power BI's built-in forecast on opioid deaths: with the last six quarters hidden it predicted about 600 deaths a quarter for Q4 2024 to Q1 2026, the same over-forecast as the other tools.
+`powerbi/ontario_forecast.pbix` has three pages, also exported as `powerbi/ontario_forecast.pdf`. The forecast page shows each Ontario series with the Python ARIMA forecast and its 95% interval (image under [Forecast to Q2 2027](#forecast-to-q2-2027)). The Ontario vs Canada page compares annual rates (image under [Ontario fell faster than Canada](#ontario-fell-faster-than-canada)). The forecast check page, below, uses Power BI's built-in forecast on opioid deaths: with the last six quarters hidden it predicted about 600 deaths per quarter for Q4 2024 to Q1 2026, the same over-forecast as the other tools.
 
 ![Power BI forecast check page](images/powerbi_forecast_check.png)
 
