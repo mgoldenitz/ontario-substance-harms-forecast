@@ -6,7 +6,7 @@ How many opioid and stimulant related deaths and hospitalizations should Ontario
 
 [Film A: Three stories on Ontario's opioid deaths](films/news-90s.mp4) (1 min 49 s, news style).
 
-Status: Python, Excel, R and Power BI versions done. The working plan is in [SCOPE.md](SCOPE.md).
+Status: Python, Excel, R and Power BI versions done. The working plan is in [docs/SCOPE.md](docs/SCOPE.md).
 
 ## Data
 
