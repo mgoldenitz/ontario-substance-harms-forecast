@@ -8,6 +8,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from data_helpers import quarter_period
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "powerbi"
 OUT.mkdir(exist_ok=True)
@@ -21,8 +23,7 @@ NAMES = {
 
 
 def quarter_start(label):
-    p = pd.Period(label.replace(" ", ""), freq="Q")
-    return p.start_time.date()
+    return quarter_period(label).start_time.date()
 
 
 q = pd.read_csv(ROOT / "data" / "processed" / "quarterly_on_ca.csv")

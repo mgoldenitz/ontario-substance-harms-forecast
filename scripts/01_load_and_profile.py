@@ -8,6 +8,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from data_helpers import parse_counts
+
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw" / "SubstanceHarmsData.csv"
 OUT = ROOT / "data" / "processed"
@@ -17,7 +19,7 @@ df = pd.read_csv(RAW, dtype=str)
 print(f"{len(df):,} rows, columns: {list(df.columns)}")
 
 # Values can carry suppression markers; keep the raw text and a numeric copy
-df["Value_num"] = pd.to_numeric(df["Value"].str.replace(",", ""), errors="coerce")
+df["Value_num"] = parse_counts(df["Value"])
 suppressed = df.loc[df["Value_num"].isna(), "Value"].value_counts()
 print("\nNon-numeric values (suppressed or missing):")
 print(suppressed.head(10))

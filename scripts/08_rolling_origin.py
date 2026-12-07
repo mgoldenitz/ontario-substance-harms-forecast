@@ -17,6 +17,8 @@ import pandas as pd
 from statsmodels.tsa.arima.model import ARIMA
 from statsmodels.tsa.holtwinters import ExponentialSmoothing
 
+from forecast_helpers import seasonal_naive
+
 warnings.filterwarnings("ignore")
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -38,16 +40,11 @@ q = pd.read_csv(ROOT / "data" / "processed" / "quarterly_on_ca.csv")
 q["period"] = pd.PeriodIndex(q["Year_Quarter"].str.replace(" ", ""), freq="Q")
 
 
-# The three models below are the same as in 02_holdout_and_forecast.py.
-# They are copied because importing script 02 would run all of it.
+# get_series, holt and best_arima match 02_holdout_and_forecast.py. They are copied
+# because importing script 02 would run all of it. seasonal_naive is shared.
 def get_series(substance, source):
     s = q[(q.Substance == substance) & (q.Source == source) & (q.Region == "Ontario")]
     return s.set_index("period")["Value_num"].sort_index().astype(float)
-
-
-def seasonal_naive(train, h):
-    last_year = train[-4:]
-    return np.array([last_year[i % 4] for i in range(h)])
 
 
 def holt(train, h):

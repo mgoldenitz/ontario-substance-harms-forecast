@@ -22,6 +22,8 @@ import pandas as pd
 from statsmodels.tsa.arima.model import ARIMA
 from statsmodels.tsa.holtwinters import ExponentialSmoothing
 
+from forecast_helpers import mae, mape, seasonal_naive
+
 warnings.filterwarnings("ignore")
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -50,11 +52,6 @@ def get_series(substance, source, region="Ontario"):
     return s.set_index("period")["Value_num"].sort_index().astype(float)
 
 
-def seasonal_naive(train, h):
-    last_year = train.iloc[-4:].to_numpy()
-    return np.array([last_year[i % 4] for i in range(h)])
-
-
 def holt(train, h):
     fit = ExponentialSmoothing(train.to_numpy(), trend="add", damped_trend=True).fit()
     return fit.forecast(h)
@@ -72,14 +69,6 @@ def best_arima(y, exog=None):
         if best is None or fit.aic < best[1].aic:
             best = ((p, d, qq), fit)
     return best
-
-
-def mae(actual, pred):
-    return float(np.mean(np.abs(actual - pred)))
-
-
-def mape(actual, pred):
-    return float(np.mean(np.abs((actual - pred) / actual)) * 100)
 
 
 metrics, predictions, forecasts = [], [], []
