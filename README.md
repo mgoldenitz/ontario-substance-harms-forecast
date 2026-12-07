@@ -69,7 +69,7 @@ Provincial policy does not explain the timing. Ontario announced HART hubs on 20
 
 Toronto's Drug Checking Service ([dashboard](https://public.tableau.com/app/profile/karen.mcdonald5803/viz/Newproposedwebsitevizs/DB-Noteworthydrugsinexpectedfentanylsamples), read 25 November 2026) shows a change in the drug supply in the same quarter:
 
-- A veterinary tranquilizer (xylazine or medetomidine) was in 25% of expected-fentanyl samples in Q3 2024, 51% in October 2024 and 76% in March 2025. The service itself reported 81% for 22 February to 7 March 2025 ([CBC News](https://www.cbc.ca/news/canada/toronto/veterinary-tranquilizers-fentanyl-testing-toronto-1.7484674)). It first found medetomidine in December 2023 (4 of 112 samples).
+- A veterinary tranquilizer (xylazine or medetomidine) was in 25% of expected-fentanyl samples in Q3 2024 (113 of 452), 43% in Q4 2024 (299 of 697), 51% in October 2024 (120 of 236) and 76% in March 2025 (142 of 187). The service itself reported 81% for 22 February to 7 March 2025 ([CBC News](https://www.cbc.ca/news/canada/toronto/veterinary-tranquilizers-fentanyl-testing-toronto-1.7484674)). It first found medetomidine in December 2023 (4 of 112 samples).
 - The main opioid changed: fluorofentanyl fell from 81% of samples in August 2024 to 15% in January 2025, and methylfentanyl-related drugs rose from 28% to 65% in November 2024.
 - The median fentanyl amount fell from 5.0% of the sample in August 2024 to 0.7% in November 2024, and stayed at 2.0% or less to November 2026.
 
@@ -106,6 +106,7 @@ The raw file is in the repository: `data/raw/SubstanceHarmsData.csv`, downloaded
 - Create a virtual environment and install the pinned packages:
   `python -m venv .venv`, then `.venv\Scripts\activate`, then `pip install -r requirements.txt`.
 - Run all analysis scripts in order from the repository root: `bash run_all.sh` (Git Bash on Windows). Script 05 needs R and the `forecast` package. `run_all.sh` skips it when `Rscript` is not found.
+  `results/forecasts.csv` is the committed run. A new run can give different values in some ARIMA rows, for example stimulant hospitalizations in Q2 2026 (228.0 in the committed file).
 - Open `dashboard/ontario_forecast.pbix` in Power BI Desktop. The report reads `powerbi/powerbi_quarterly.csv` by its absolute path. If the folder moves, point the data source to the new path. Report steps are in `dashboard/POWERBI_STEPS.md`.
 - Run the checks: `pip install pytest==9.2.0 ruff==0.17.6`, then `ruff check` and `pytest tests -q`.
 
