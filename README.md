@@ -99,9 +99,27 @@ Film A is at the top of this page.
 
 [Film B: The next dot is still empty](films/chart-150s.mp4) (2 min 49 s, one chart).
 
+## How to reproduce
+
+The raw file is in the repository: `data/raw/SubstanceHarmsData.csv`, downloaded 25 October 2026. The download URL is in the header of `scripts/01_load_and_profile.py`.
+
+- Create a virtual environment and install the pinned packages:
+  `python -m venv .venv`, then `.venv\Scriptsctivate`, then `pip install -r requirements.txt`.
+- Run all analysis scripts in order from the repository root: `bash run_all.sh` (Git Bash on Windows). Script 05 needs R and the `forecast` package. `run_all.sh` skips it when `Rscript` is not found.
+- Open `dashboard/ontario_forecast.pbix` in Power BI Desktop. The report reads `powerbi/powerbi_quarterly.csv` by its absolute path. If the folder moves, point the data source to the new path. Report steps are in `dashboard/POWERBI_STEPS.md`.
+- Run the checks: `pip install pytest==9.2.0 ruff==0.17.6`, then `ruff check` and `pytest tests -q`.
+
+R packages: `forecast` (script 05). R version: not recorded in this repository.
+
 ## Limitations
 
-Recent quarters are preliminary and Health Infobase revises earlier quarters with each release, so results depend on the download date. Death and hospitalization counts come from different systems (coroners and medical examiners for deaths, hospital discharge records for hospitalizations), and definitions vary by province. A forecast extends past patterns and cannot anticipate a change in the drug supply or in policy.
+Recent quarters are preliminary and Health Infobase revises earlier quarters with each release, so results depend on the download date. Death and hospitalization counts come from different systems (coroners and medical examiners for deaths, hospital discharge records for hospitalizations), and definitions vary by province. A forecast extends past patterns and cannot anticipate a change in the drug supply or in policy. The file marks 4,543 values as "Suppr.". None of the Ontario series used here has a suppressed quarter.
+
+## Future work
+
+- Add the Canadian Substance Use Survey as context. The plan is in `docs/SCOPE.md`. No survey data are in this repository.
+- Read the Health Infobase data notes on which recent quarters are preliminary, as `docs/SCOPE.md` plans.
+- Test the model scripts. The unit tests in `tests/` cover the parsing and forecast helpers only.
 
 ## Tools
 
@@ -109,4 +127,4 @@ Python (pandas, statsmodels), R, Excel, Power BI.
 
 ## Data licence
 
-Health Infobase data are published under the Open Government Licence - Canada. Code in this repository is under the MIT License.
+Health Infobase data are published under the Open Government Licence - Canada. Code in this repository is under the MIT License. Each data source keeps its own licence and terms. This includes CATIE, CBC News and the Toronto Drug Checking Service dashboard named in the Results section.
