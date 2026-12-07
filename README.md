@@ -2,6 +2,10 @@
 
 How many opioid and stimulant related deaths and hospitalizations should Ontario expect from Q2 2026 to Q2 2027, how wide is the uncertainty, and does Ontario's trend follow Canada's?
 
+[![Film A poster](films/poster-news-90s.jpg)](films/news-90s.mp4)
+
+[Film A: Three stories on Ontario's opioid deaths](films/news-90s.mp4) (1 min 49 s, news style).
+
 Status: Python, Excel, R and Power BI versions done. The working plan is in [SCOPE.md](SCOPE.md).
 
 ## Data
@@ -23,6 +27,14 @@ Ontario's counts dropped sharply at the end of 2024. Opioid deaths were 581 in Q
 
 Models are fit on Q1 2016 to Q3 2024 and tested on Q4 2024 to Q1 2026, the six quarters from the start of the drop. A seasonal naive baseline, Holt's exponential smoothing with a damped trend and an ARIMA chosen by AIC are compared on MAE and MAPE. Because one holdout from one start point can be lucky or unlucky, a rolling-origin test repeats the comparison on normal quarters: the cut moves forward one quarter at a time from Q4 2019 to Q1 2023, the models are refit on all quarters up to each cut, and each forecasts the next six quarters, all at or before Q3 2024. The final forecasts use all quarters, with and without a level-shift term from Q4 2024, and report 80% and 95% prediction intervals. The same forecasts are repeated in Excel and R, and a Power BI report shows them with the forecast visual.
 
+![Data flow](images/diagram-dataflow.svg)
+
+Health Infobase CSV to holdout tests, forecasts, Excel and Power BI, plus the event chart and the drug-checking values read from the Toronto dashboard.
+
+![Holdout and forecast steps](images/diagram-lifecycle.svg)
+
+How each series moves through 02_holdout_and_forecast.py.
+
 ## Results
 
 In short:
@@ -37,6 +49,8 @@ In short:
 
 The models were trained on data up to Q3 2024 and asked to forecast the next six quarters. All of them forecast too high, because nothing in the earlier data pointed to a drop. For opioid deaths the best model, ARIMA(0,1,0), was off by 207 deaths a quarter (MAPE 57%), and only 3 of the 6 actual values fell inside its 95% interval. The seasonal naive baseline was off by 242 (66%). Stimulant deaths had a similar error (about 189, 50%). Hospitalizations were easier to forecast (MAPE 25% for opioids, 17% for stimulants). Details: `results/holdout_metrics.csv`.
 
+![Holdout test for Ontario opioid deaths](images/holdout_opioid_deaths.png)
+
 ### Rolling-origin test: the models work in normal quarters
 
 To check whether the models were simply weak, the test was repeated at 14 start points from Q4 2019 to Q1 2023, all before the drop. Here ARIMA was off by 85 opioid deaths a quarter (MAPE 13%) and by 69 stimulant deaths (13%). Its 95% interval held the real value 93% to 98% of the time, so the intervals are about the right width. The large holdout error comes from the drop, not from the models. Details: `results/rolling_origin_summary.csv` and `results/rolling_origin_by_horizon.csv`.
@@ -45,6 +59,8 @@ To check whether the models were simply weak, the test was repeated at 14 start 
 
 Refit on all quarters, ARIMA forecasts about 389 opioid deaths a quarter from Q2 2026 to Q2 2027. This model is a random walk: it carries the last value (389 in Q1 2026) forward, and only the uncertainty grows. The 95% interval is 254 to 524 in Q2 2026 and 87 to 691 by Q2 2027. A level-shift term for the Q4 2024 drop makes the interval narrower but does not move the opioid death forecast. If Health Infobase revises the Q1 2026 count, the forecast moves by the same amount. All forecasts are in `results/forecasts.csv` and the charts in `images/`.
 
+![Ontario forecast page](images/powerbi_ontario_forecast.png)
+
 ### Python, R and Excel agree
 
 For opioid deaths, R's auto.arima and the Python model search give the same model, ARIMA(0,1,0), with the same holdout error (207.3) and the same forecast (389). Excel's FORECAST.ETS has the largest error (MAPE 84%), because its exponential smoothing model includes the upward trend from before the drop.
@@ -52,6 +68,8 @@ For opioid deaths, R's auto.arima and the Python model search give the same mode
 ### Ontario fell faster than Canada
 
 Ontario's opioid death rate fell from 14.0 per 100,000 in 2024 to 8.7 in 2025 (down 38%). Canada's fell from 16.2 to 13.7 (down 15%). Ontario's stimulant death rate fell from 13.2 to 9.3, and Canada's from 14.2 to 13.3. Canada's totals include Ontario, so the gap with the rest of the country is larger than these figures show. The rates are in `results/ontario_vs_canada_rates.csv`.
+
+![Ontario vs Canada page](images/powerbi_ontario_vs_canada.png)
 
 ### What changed in late 2024?
 
@@ -67,26 +85,6 @@ These samples come only from Toronto and from people who chose to use the servic
 
 ![Ontario deaths with policy events](images/event_timeline.png)
 
-## Power BI Report
-
-`powerbi/ontario_forecast.pbix` has three pages, also exported as `powerbi/ontario_forecast.pdf`. The first shows each Ontario series with the Python ARIMA forecast and its 95% interval. The second compares Ontario and Canada annual rates. The third uses Power BI's built-in forecast on opioid deaths: with the last six quarters hidden it predicted about 600 deaths a quarter for Q4 2024 to Q1 2026, the same over-forecast as the other tools.
-
-![Ontario forecast page](images/powerbi_ontario_forecast.png)
-
-![Ontario vs Canada page](images/powerbi_ontario_vs_canada.png)
-
-![Power BI forecast check page](images/powerbi_forecast_check.png)
-
-## Diagrams
-
-![Data flow](images/diagram-dataflow.svg)
-
-Health Infobase CSV to holdout tests, forecasts, Excel and Power BI, plus the event chart and the drug-checking values read from the Toronto dashboard.
-
-![Holdout and forecast steps](images/diagram-lifecycle.svg)
-
-How each series moves through 02_holdout_and_forecast.py.
-
 ![Policy, drug supply and deaths, August 2024 to March 2025](images/diagram-timeline.svg)
 
 Ontario policy dates, Toronto drug-checking values and Ontario opioid deaths from August 2024 to March 2025 (dates show month and day). Drug-checking values are monthly and drawn on the first day of the month. Death counts are quarter totals drawn at mid-quarter.
@@ -95,11 +93,15 @@ Ontario policy dates, Toronto drug-checking values and Ontario opioid deaths fro
 
 CATIE's possible causes of the drop, grouped by what this project's data can show. "Supported" means the Toronto data show the change in the same quarter as the drop. It does not show cause.
 
+## Power BI Report
+
+`powerbi/ontario_forecast.pbix` has three pages, also exported as `powerbi/ontario_forecast.pdf`. The first shows each Ontario series with the Python ARIMA forecast and its 95% interval. The second compares Ontario and Canada annual rates. The third uses Power BI's built-in forecast on opioid deaths: with the last six quarters hidden it predicted about 600 deaths a quarter for Q4 2024 to Q1 2026, the same over-forecast as the other tools.
+
+![Power BI forecast check page](images/powerbi_forecast_check.png)
+
 ## Films
 
-[![Film A poster](films/poster-news-90s.jpg)](films/news-90s.mp4)
-
-[Film A: Three stories on Ontario's opioid deaths](films/news-90s.mp4) (1 min 49 s, news style).
+Film A is at the top of this page.
 
 [![Film B poster](films/poster-chart-150s.jpg)](films/chart-150s.mp4)
 
