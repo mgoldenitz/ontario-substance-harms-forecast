@@ -1,7 +1,7 @@
 """Compare Ontario with Canada using annual crude rates per 100,000.
 
 2026 is left out because the file only has January to March for that year.
-Output: results/ontario_vs_canada_rates.csv, images/ontario_vs_canada_rates.png
+Output: results/ontario_vs_canada_rates.csv, docs/images/ontario_vs_canada_rates.png
 """
 from pathlib import Path
 
@@ -46,4 +46,4 @@ axes[1, 0].set_ylabel("Rate per 100,000")
 axes[0, 0].legend(frameon=False, fontsize=8)
 fig.suptitle("Ontario and Canada, annual crude rates, 2016 to 2025")
 fig.tight_layout()
-fig.savefig(ROOT / "images" / "ontario_vs_canada_rates.png", dpi=150)
+fig.savefig(ROOT / "docs" / "images" / "ontario_vs_canada_rates.png", dpi=150)

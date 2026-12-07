@@ -4,7 +4,7 @@ The events are annotations only. They are not inputs to any model.
 
 Input: data/processed/quarterly_on_ca.csv (from 01_load_and_profile.py)
        data/events.csv (dates, sources and links found through Google News)
-Output: images/event_timeline.png
+Output: docs/images/event_timeline.png
 """
 from pathlib import Path
 
@@ -52,5 +52,5 @@ ax.set_xlabel("Each point is drawn at the start of its quarter")
 ax.set_ylim(bottom=0)
 ax.legend(frameon=False, fontsize=8, loc="lower left")
 fig.tight_layout()
-fig.savefig(ROOT / "images" / "event_timeline.png", dpi=150)
+fig.savefig(ROOT / "docs" / "images" / "event_timeline.png", dpi=150)
 print(events[["date", "short_label", "source"]].to_string(index=False))

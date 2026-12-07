@@ -7,7 +7,7 @@ dummy from 2024 Q4, for 2026 Q2 to 2027 Q2 with 80% and 95% intervals.
 
 Input: data/processed/quarterly_on_ca.csv (from 01_load_and_profile.py)
 Output: results/holdout_metrics.csv, results/holdout_predictions.csv,
-        results/forecasts.csv, images/holdout_<series>.png, images/forecast_<series>.png
+        results/forecasts.csv, docs/images/holdout_<series>.png, docs/images/forecast_<series>.png
 """
 import itertools
 import warnings
@@ -26,7 +26,7 @@ warnings.filterwarnings("ignore")
 
 ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
-IMAGES = ROOT / "images"
+IMAGES = ROOT / "docs" / "images"
 RESULTS.mkdir(exist_ok=True)
 IMAGES.mkdir(exist_ok=True)
 

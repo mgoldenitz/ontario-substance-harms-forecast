@@ -26,7 +26,7 @@ to_ts <- function(substance, source) {
 }
 
 dir.create("results", showWarnings = FALSE)
-dir.create("images", showWarnings = FALSE)
+dir.create(file.path("docs", "images"), showWarnings = FALSE)
 metrics <- list()
 forecasts <- list()
 
@@ -73,7 +73,7 @@ for (name in names(series)) {
     )
   }
 
-  png(file.path("images", paste0("r_forecast_", name, ".png")), width = 1350, height = 675, res = 150)
+  png(file.path("docs", "images", paste0("r_forecast_", name, ".png")), width = 1350, height = 675, res = 150)
   plot(fc_shift, main = paste("Ontario", gsub("_", " ", name), "- R auto.arima with level shift"),
        ylab = "Count per quarter", fcol = "#d62728", shadecols = c("#f4c7c7", "#e89a9a"))
   dev.off()
