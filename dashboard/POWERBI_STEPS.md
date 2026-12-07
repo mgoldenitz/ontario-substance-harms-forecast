@@ -46,4 +46,4 @@ Last actual =
 3. Set Ignore last to 6 to see what Power BI's model would have predicted for the holdout quarters (Q4 2024 to Q1 2026), then set it back to 0 for the real forecast.
 4. Power BI uses its own exponential smoothing model, so its numbers will differ from the Python ARIMA and from Excel's FORECAST.ETS.
 
-Save the report as `powerbi/ontario_substance_harms.pbix` and export page 1 as a PNG to `images/powerbi_forecast.png` for the README.
+Save the report as `dashboard/ontario_substance_harms.pbix` and export page 1 as a PNG to `docs/images/powerbi_forecast.png` for the README.

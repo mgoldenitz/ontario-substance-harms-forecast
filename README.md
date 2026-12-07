@@ -95,7 +95,7 @@ CATIE's possible causes of the drop, grouped by what this project's data can sho
 
 ## Power BI Report
 
-`powerbi/ontario_forecast.pbix` has three pages, also exported as `powerbi/ontario_forecast.pdf`. The forecast page shows each Ontario series with the Python ARIMA forecast and its 95% interval (image under [Forecast to Q2 2027](#forecast-to-q2-2027)). The Ontario vs Canada page compares annual rates (image under [Ontario fell faster than Canada](#ontario-fell-faster-than-canada)). The forecast check page, below, uses Power BI's built-in forecast on opioid deaths: with the last six quarters hidden it predicted about 600 deaths per quarter for Q4 2024 to Q1 2026, the same over-forecast as the other tools.
+`dashboard/ontario_forecast.pbix` has three pages, also exported as `dashboard/ontario_forecast.pdf`. The forecast page shows each Ontario series with the Python ARIMA forecast and its 95% interval (image under [Forecast to Q2 2027](#forecast-to-q2-2027)). The Ontario vs Canada page compares annual rates (image under [Ontario fell faster than Canada](#ontario-fell-faster-than-canada)). The forecast check page, below, uses Power BI's built-in forecast on opioid deaths: with the last six quarters hidden it predicted about 600 deaths per quarter for Q4 2024 to Q1 2026, the same over-forecast as the other tools.
 
 ![Power BI forecast check page](docs/images/powerbi_forecast_check.png)
 
@@ -119,7 +119,7 @@ Film A is at the top of this page.
 
 `scripts/05_forecast.R` repeats the holdout test and forecast in R with the forecast package (snaive, ets, auto.arima, and auto.arima with a level-shift regressor). It writes `results/r_holdout_metrics.csv`, `results/r_forecasts.csv` and `docs/images/r_forecast_<series>.png`. Run it with `Rscript scripts/05_forecast.R` after script 01; it needs the forecast package.
 
-`scripts/06_powerbi_export.py` writes `powerbi/powerbi_quarterly.csv` (actual counts for Ontario and Canada plus the Ontario forecasts with interval bounds). `powerbi/POWERBI_STEPS.md` has the steps for building the report.
+`scripts/06_powerbi_export.py` writes `powerbi/powerbi_quarterly.csv` (actual counts for Ontario and Canada plus the Ontario forecasts with interval bounds). `dashboard/POWERBI_STEPS.md` has the steps for building the report.
 
 `scripts/07_event_timeline.py` draws Ontario opioid and stimulant deaths per quarter from Q1 2022 with the events in `data/events.csv` and writes `docs/images/event_timeline.png`.
 
