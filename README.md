@@ -2,9 +2,9 @@
 
 How many opioid and stimulant related deaths and hospitalizations should Ontario expect from Q2 2026 to Q2 2027? How wide is the uncertainty? Does Ontario's trend follow Canada's?
 
-[![Film A poster](films/poster-news-90s.jpg)](films/news-90s.mp4)
+![Film A poster](films/poster-news-90s.jpg)
 
-[Film A: Three stories on Ontario's opioid deaths](films/news-90s.mp4) (1 min 49 s, news style).
+Film A: Three stories on Ontario's opioid deaths (1 min 49 s, news style). The film file is not in this repo.
 
 Status: Python, Excel, R and Power BI versions done. The working plan is in [docs/SCOPE.md](docs/SCOPE.md).
 
@@ -95,9 +95,9 @@ CATIE's possible causes of the drop, grouped by what this project's data can sho
 
 Film A is at the top of this page.
 
-[![Film B poster](films/poster-chart-150s.jpg)](films/chart-150s.mp4)
+![Film B poster](films/poster-chart-150s.jpg)
 
-[Film B: The next dot is still empty](films/chart-150s.mp4) (2 min 49 s, one chart).
+Film B: The next dot is still empty (2 min 49 s, one chart). The film file is not in this repo.
 
 ## How to reproduce
 

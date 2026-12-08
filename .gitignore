@@ -42,3 +42,8 @@ graphify-out/
 films/*/out/
 films/*/stills/
 films/*/fonts/
+
+# Narration audio (cloned voice) and rendered films stay on this computer only
+films/*.mp4
+films/**/*.wav
+films/**/*.mp3
