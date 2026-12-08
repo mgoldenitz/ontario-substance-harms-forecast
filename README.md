@@ -6,7 +6,7 @@ How many opioid and stimulant related deaths and hospitalizations should Ontario
 
 Film A: Three stories on Ontario's opioid deaths (1 min 49 s, news style). The film file is not in this repo.
 
-Status: Python, Excel, R and Power BI versions done. The working plan is in [docs/SCOPE.md](docs/SCOPE.md).
+Status: complete. The working plan is in [docs/SCOPE.md](docs/SCOPE.md).
 
 ## Data
 
@@ -39,7 +39,7 @@ In short:
 
 ### Holdout test: every model missed the drop
 
-The project trained the models on data up to Q3 2024. It asked each model to forecast the next six quarters. All of them forecast too high, because nothing in the earlier data pointed to a drop. For opioid deaths, the best model was ARIMA(0,1,0). It was off by 207 deaths per quarter (MAPE 57%). Only 3 of the 6 actual values fell inside its 95% interval. The seasonal naive baseline was off by 242 (66%). Stimulant deaths had a similar error (about 189, 50%). Hospitalizations were easier to forecast (MAPE 26.5% for opioids, 17% for stimulants). Details: `results/holdout_metrics.csv`.
+The project trained the models on data up to Q3 2024. It asked each model to forecast the next six quarters. All of them forecast too high, because nothing in the earlier data pointed to a drop. For opioid deaths, the best model was ARIMA(0,1,0). It was off by 207 deaths per quarter (MAPE 57%). Only 3 of the 6 actual values fell inside its 95% interval. The seasonal naive baseline was off by 242 (66%). Stimulant deaths had a similar error (about 189, 50%). Hospitalizations were easier to forecast (MAPE 26.5% for opioids, 17% for stimulants). R's auto.arima gives the same model and error. Excel's FORECAST.ETS has the largest error (MAPE 84%). Details: `results/holdout_metrics.csv`.
 
 ![Holdout test for Ontario opioid deaths](docs/images/holdout_opioid_deaths.png)
 
@@ -52,10 +52,6 @@ To check whether the models were simply weak, the project repeated the test at 1
 Refit on all quarters, ARIMA forecasts about 389 opioid deaths per quarter from Q2 2026 to Q2 2027. This model is a random walk. It carries the last value (389 in Q1 2026) forward. Only the uncertainty grows. Its 95% interval is 247 to 532 in Q2 2026 and 70 to 708 by Q2 2027 (80%: 296 to 482, and 181 to 597). A level-shift term for the Q4 2024 drop narrows the interval to 254 to 524 and 87 to 691 (80%: 301 to 477, and 191 to 587). It does not move the opioid death forecast. If Health Infobase revises the Q1 2026 count, the forecast moves by the same amount. All forecasts are in `results/forecasts.csv` and the charts in `docs/images/`.
 
 ![Ontario forecast page](docs/images/powerbi_ontario_forecast.png)
-
-### Python, R and Excel agree
-
-For opioid deaths, R's auto.arima and the Python model search select the same model, ARIMA(0,1,0). Both give the same holdout error (207.3) and the same forecast (389). Excel's FORECAST.ETS has the largest error (MAPE 84%). Its exponential smoothing model includes the upward trend from before the drop.
 
 ### Ontario fell faster than Canada
 
@@ -109,8 +105,6 @@ The raw file is in the repository: `data/raw/SubstanceHarmsData.csv`, downloaded
   `results/forecasts.csv` is the committed run. A new run can give different values in some ARIMA rows. For example, stimulant hospitalizations in Q2 2026 may differ from the committed file, which has 228.0.
 - Open `dashboard/ontario_forecast.pbix` in Power BI Desktop. The report reads `powerbi/powerbi_quarterly.csv` by its absolute path. If the folder moves, point the data source to the new path. Report steps are in `dashboard/POWERBI_STEPS.md`.
 - Run the checks: `pip install pytest==9.2.0 ruff==0.17.6`, then `ruff check` and `pytest tests -q`.
-
-R packages: `forecast` (script 05). R version: not recorded in this repository.
 
 ## Limitations
 
