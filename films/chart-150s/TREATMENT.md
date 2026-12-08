@@ -1,6 +1,6 @@
 # Treatment: "The next dot is still empty"
 
-Style: Data Storytelling. 16:9, 1920 x 1080, 24 fps, about 150 s. English. Audience: a class of non-technical viewers. Narration: the author's own cloned voice (lines.json). Every number: FACTS.md.
+Style: Data Storytelling. 16:9, 1920 x 1080, 24 fps, about 150 s. English. Audience: a class of non-technical viewers. Narration: lines.json. Every number: FACTS.md.
 
 ## 1. Three candidate structures
 

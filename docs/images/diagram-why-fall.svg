@@ -1240,15 +1240,15 @@ opened. The complete license is preserved in
           <text data-node-label="" x="689" class="t-primary tree-label" font-size="13" font-weight="560" text-anchor="start"><tspan x="689" y="498.5">Earlier deaths</tspan></text>
           <text x="689" class="t-muted tree-sublabel" font-size="11" text-anchor="start"><tspan x="689" y="517.5">Highest-risk people died</tspan><tspan x="689" y="531.5">before</tspan></text>
         </g>
-        <g id="node-nat" data-node-id="nat" data-node-label="National decline" tabindex="0" role="button" aria-label="Focus National decline, 2024: Ontario -15.4%, Canada -17.1%, Leaf" aria-pressed="false" data-node-kind="external" data-node-sublabel="2024: Ontario -15.4%, Canada -17.1%" data-node-context="Leaf" data-tree-depth="2" data-tree-ancestors="ctx q" class="tree-hue-frontend">
-          <title>National decline · 2024: Ontario -15.4%, Canada -17.1% · Leaf</title>
+        <g id="node-nat" data-node-id="nat" data-node-label="National decline" tabindex="0" role="button" aria-label="Focus National decline, 2024: Ontario -15.4%, Canada -17.1% (CATIE), Leaf" aria-pressed="false" data-node-kind="external" data-node-sublabel="2024: Ontario -15.4%, Canada -17.1% (CATIE)" data-node-context="Leaf" data-tree-depth="2" data-tree-ancestors="ctx q" class="tree-hue-frontend">
+          <title>National decline · 2024: Ontario -15.4%, Canada -17.1% (CATIE) · Leaf</title>
 
           <rect x="921" y="308" width="168" height="73" rx="10" class="c-mask"/>
           <rect x="921" y="308" width="168" height="73" rx="10" class="c-external tree-leaf" data-animate="node" style="--step: 2; --flow-node-name: archify-relay-node-11;" stroke-width="1"/>
 
           <circle cx="1005" cy="308" r="2.6" class="tree-socket" stroke-width="1.4"/>
           <text data-node-label="" x="1005" class="t-primary tree-label" font-size="13" font-weight="560" text-anchor="middle"><tspan x="1005" y="332.5">National decline</tspan></text>
-          <text x="1005" class="t-muted tree-sublabel" font-size="11" text-anchor="middle"><tspan x="1005" y="351.5">2024: Ontario -15.4%,</tspan><tspan x="1005" y="365.5">Canada -17.1%</tspan></text>
+          <text x="1005" class="t-muted tree-sublabel" font-size="11" text-anchor="middle"><tspan x="1005" y="351.5">2024: Ontario -15.4%,</tspan><tspan x="1005" y="365.5">Canada -17.1% (CATIE)</tspan></text>
         </g>
         <g id="node-sites" data-node-id="sites" data-node-label="Before closures" tabindex="0" role="button" aria-label="Focus Before closures, Deaths fell before 31 Mar 2025, Leaf" aria-pressed="false" data-node-kind="external" data-node-sublabel="Deaths fell before 31 Mar 2025" data-node-context="Leaf" data-tree-depth="2" data-tree-ancestors="ctx q" class="tree-hue-frontend">
           <title>Before closures · Deaths fell before 31 Mar 2025 · Leaf</title>

@@ -10,9 +10,6 @@ Music
 - Score composed in code for this film. Instrument samples: VSCO-2-CE (CC0, github.com/sgossner/VSCO-2-CE) and VCSL (CC0, github.com/sgossner/VCSL).
 - Sound effects made in code (core/audio/sfx.py).
 
-Voice
-- Narration: ElevenLabs cloned voice of the author.
-
 Fonts (SIL Open Font License)
 - Barlow Condensed (Jeremy Tribby), IBM Plex Mono (IBM).
 

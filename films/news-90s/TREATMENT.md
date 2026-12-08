@@ -10,7 +10,7 @@ Benchmark: a one-and-a-half-minute evening-news data package: a rundown, three s
 2. Cold open on the 581 to 330 split-flap, then the stories. Rejected: the rundown would come too late for a 90 s piece.
 3. One long timeline story with the forecast as a tag. Rejected: too dense, no clear verdict per item.
 
-## Narration (final; voice: ElevenLabs cloned voice QZiWIAsuZoXZgXlHAcTN)
+## Narration (final)
 
 The voice text is in `lines.json` ("say" is spoken, "text" is the subtitle and the Whisper check).
 

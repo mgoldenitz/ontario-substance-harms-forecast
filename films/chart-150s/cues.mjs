@@ -1,7 +1,7 @@
 // Write out/cues.json from the page's own caption timing (window.CUES), so the .srt matches the screen.
 // Run from the library folder: node <film>/cues.mjs <film>
 import fs from 'fs'; import path from 'path'; import { pathToFileURL } from 'url';
-const LIB = process.env.LIB || 'C:/Users/mgold/lemo-opuscar';
+const LIB = process.env.LIB || `${process.env.HOME || process.env.USERPROFILE}/lemo-opuscar`;
 const { openDemo, closeServer, requireDemo } = await import(pathToFileURL(path.join(LIB, 'core/render/page.mjs')).href);
 const dir = process.argv[2]; requireDemo(dir);
 const { browser, page } = await openDemo(dir, { w: 1920, h: 1080, q: '', gl: false });

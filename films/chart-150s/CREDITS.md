@@ -2,10 +2,6 @@
 
 Film: "The next dot is still empty", by Michael Goldenitz.
 
-## Voice
-
-Narration in the author's own cloned voice, made with ElevenLabs.
-
 ## Fonts (SIL Open Font License 1.1)
 
 - Newsreader, by Production Type

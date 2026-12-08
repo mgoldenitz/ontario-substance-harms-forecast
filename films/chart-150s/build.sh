@@ -4,9 +4,10 @@
 # The narration (out/voice/L01.wav to L20.wav, mono) must already exist. This script does not call ElevenLabs.
 set -e
 HERE=$(cd "$(dirname "$0")" && pwd)
-LIB=/c/Users/mgold/lemo-opuscar
+LIB=${LIB:-$HOME/lemo-opuscar}
 export LIB
-export SSL_CERT_FILE=C:/Users/mgold/.claude/certs/windows-roots.pem PYTHONIOENCODING=utf-8 NODE_OPTIONS=--use-system-ca
+# Behind an HTTPS-scanning proxy, set SSL_CERT_FILE before you run this.
+export PYTHONIOENCODING=utf-8 NODE_OPTIONS=--use-system-ca
 PY="$LIB/.venv/Scripts/python.exe"
 OUT="$HERE/.."; NAME=chart-150s
 cd "$LIB"

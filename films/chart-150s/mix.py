@@ -7,7 +7,7 @@ from math import gcd
 from scipy.signal import resample_poly
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.environ.get('LIB', 'C:/Users/mgold/lemo-opuscar'))
+sys.path.insert(0, os.environ.get('LIB', os.path.expanduser('~/lemo-opuscar')))
 from core.audio.sfx import SR, bp, noise, t_, compress, limit, add, whoosh, thump, ding, pop, clack
 
 EVJ = json.load(open(os.path.join(HERE, 'events.json'), encoding='utf-8'))

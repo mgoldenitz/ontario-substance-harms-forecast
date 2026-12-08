@@ -1,6 +1,6 @@
 """Load the Health Infobase substance harms CSV and profile the Ontario and Canada series.
 
-Input: data/raw/SubstanceHarmsData.csv, downloaded from
+Input: data/raw/SubstanceHarmsData.csv, downloaded 25 October 2026 from
 https://health-infobase.canada.ca/src/doc/SRHD/SubstanceHarmsData.csv
 Output: data/processed/series_inventory.csv and data/processed/quarterly_on_ca.csv
 """
