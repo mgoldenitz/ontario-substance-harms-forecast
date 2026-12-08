@@ -47,3 +47,4 @@ films/*/fonts/
 films/*.mp4
 films/**/*.wav
 films/**/*.mp3
+.graphifyignore
