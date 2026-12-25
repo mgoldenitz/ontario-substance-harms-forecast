@@ -39,7 +39,7 @@ In short:
 
 ### Holdout test: every model missed the drop
 
-The project trained the models on data up to Q3 2024. It asked each model to forecast the next six quarters. All of them forecast too high, because nothing in the earlier data pointed to a drop. For opioid deaths, the best model was ARIMA(0,1,0). It was off by 207 deaths per quarter (MAPE 57%). Only 3 of the 6 actual values fell inside its 95% interval. The seasonal naive baseline was off by 242 (66%). Stimulant deaths had a similar error (about 189, 50%). Hospitalizations were easier to forecast (MAPE 26.5% for opioids, 17% for stimulants). R's auto.arima gives the same model and error. Excel's FORECAST.ETS has the largest error (MAPE 84%). Details: `results/holdout_metrics.csv`.
+The project trained the models on data up to Q3 2024. It asked each model to forecast the next six quarters. All of them forecast too high, because nothing in the earlier data pointed to a drop. For opioid deaths, the best model was ARIMA(0,1,0). It was off by 207 deaths per quarter (MAPE 57%). Only 3 of the 6 actual values fell inside its 95% interval. The seasonal naive baseline was off by 242 (66%). Stimulant deaths had a similar error (about 189, 50%). Hospitalizations were easier to forecast (MAPE 26.5% for opioids, 17% for stimulants). For both death series, R's auto.arima gives the same model and error. For hospitalizations it picks other models (MAPE 25.3% for opioids, 22.6% for stimulants). Excel's FORECAST.ETS has the largest error (MAPE 84%). Details: `results/holdout_metrics.csv` and `results/r_holdout_metrics.csv`.
 
 ![Holdout test for Ontario opioid deaths](docs/images/holdout_opioid_deaths.png)
 
